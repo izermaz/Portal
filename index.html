@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f172a">
+<title>Danielson Usinage</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%238B1518'/%3E%3Cstop offset='100%25' stop-color='%23E32227'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='18' fill='url(%23g)'/%3E%3Ctext x='50' y='52' font-family='Arial Black,sans-serif' font-weight='900' font-size='19' fill='white' text-anchor='middle'%3Edanielson%3C/text%3E%3Ctext x='64' y='73' font-family='Georgia,serif' font-style='italic' font-weight='bold' font-size='16' fill='white' text-anchor='middle'%3EUsinage%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%238B1518'/%3E%3Cstop offset='100%25' stop-color='%23E32227'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='18' fill='url(%23g)'/%3E%3Ctext x='50' y='52' font-family='Arial Black,sans-serif' font-weight='900' font-size='19' fill='white' text-anchor='middle'%3Edanielson%3C/text%3E%3Ctext x='64' y='73' font-family='Georgia,serif' font-style='italic' font-weight='bold' font-size='16' fill='white' text-anchor='middle'%3EUsinage%3C/text%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  body { background: #0f172a; color: #f8fafc; min-height: 100vh; padding: 28px 16px; display: flex; flex-direction: column; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; }
+  .logo { width: 52px; height: 52px; border-radius: 14px; box-shadow: 0 4px 14px rgba(227,34,39,0.35); }
+  .cards { width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 16px; }
+  a.app-card { background: #1e293b; border: 1px solid #334155; color: #f8fafc; text-decoration: none; padding: 20px; border-radius: 18px; display: flex; align-items: center; gap: 16px; transition: transform 0.1s, border-color 0.15s; box-shadow: 0 6px 18px rgba(0,0,0,0.3); }
+  a.app-card:active { transform: scale(0.98); border-color: #e32227; }
+  .icon { width: 50px; height: 50px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+  .title { font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+  .desc { font-size: 12px; color: #94a3b8; line-height: 1.35; }
+  .footer { margin-top: auto; padding-top: 24px; font-size: 11px; color: #64748b; }
+</style>
+</head>
+<body>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 100 100" xmlns="http://w3.org">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#8B1518"/><stop offset="100%" stop-color="#E32227"/></linearGradient></defs>
+      <rect width="100" height="100" rx="18" fill="url(#g)"/>
+      <text x="50" y="52" font-family="Arial Black,sans-serif" font-weight="900" font-size="18.5" fill="#fff" text-anchor="middle">danielson</text>
+      <text x="64" y="73" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="15.5" fill="#fff" text-anchor="middle">Usinage</text>
+    </svg>
+    <div>
+      <div style="font-size:20px; font-weight:900;">Danielson Usinage</div>
+      <div style="font-size:12px; color:#94a3b8;">Portail Applications Atelier</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <a class="app-card" href="https://izermaz.github.io/Pointeuse-DE/">
+      <div class="icon" style="background:#3F8E7E;">⏱️</div>
+      <div><div class="title">Pointeuse WorkPLAN</div><div class="desc">Badge Code-128, présence en direct & cumul hebdo</div></div>
+    </a>
+    <a class="app-card" href="https://izermaz.github.io/Outils_Atelier/">
+      <div class="icon" style="background:#0284c7;">⚙️</div>
+      <div><div class="title">Outils Méthodes Atelier</div><div class="desc">Conditions de coupe, Tolerator ISO, Trigo & Dilatation</div></div>
+    </a>
+    <a class="app-card" href="https://izermaz.github.io/Foot-midi/">
+      <div class="icon" style="background:#10b981;">⚽</div>
+      <div><div class="title">Tennis-Ballon du Midi</div><div class="desc">Tirage au sort, classement podium, trophées & paris</div></div>
+    </a>
+  </div>
+
+  <div class="footer">Danielson Engineering Usinage • Magny-Cours</div>
+
+<script>
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./sw.js'); }
+</script>
+</body>
+</html>
